@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website of YOUR NAME." />
+  <title>YOUR NAME | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="bg-glow glow-one"></div><div class="bg-glow glow-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">Y</span><span>YOUR NAME<span class="accent">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN & BUILD</p>
+        <h1>Hi, I'm <span class="gradient-text">YOUR NAME</span>.<br> I build things for the web.</h1>
+        <p class="hero-text">I'm an aspiring developer who enjoys learning new technologies and turning ideas into useful, beautiful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:YOUR_EMAIL">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span></span><span></span><span></span><small>PROFILE.exe</small></div>
+          <div class="avatar">YN</div>
+          <p class="profile-name">YOUR NAME</p>
+          <p class="profile-role">Aspiring Developer</p>
+          <div class="profile-line"></div>
+          <div class="profile-tags"><span>Curious</span><span>Creative</span><span>Consistent</span></div>
+          <div class="profile-footer"><span>STATUS</span><b><i></i> Learning every day</b></div>
+        </div>
+        <div class="floating-chip chip-code">⌘ &nbsp; CODE</div>
+        <div class="floating-chip chip-web">✦ &nbsp; CREATE</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span class="gradient-text">myself</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy"><p class="large-copy">I believe every great developer starts with curiosity.</p><p>I'm currently building my skills in web development and exploring how technology can solve real problems. I enjoy experimenting, learning from mistakes, and improving one project at a time.</p></div>
+        <div class="info-grid">
+          <div class="info-card"><span class="info-icon">⌘</span><h3>What I do</h3><p>Learning, coding and creating web projects.</p></div>
+          <div class="info-card"><span class="info-icon">◎</span><h3>My approach</h3><p>Stay curious, keep practicing, build consistently.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & <span class="gradient-text">technologies</span></h2><p class="section-subtitle">A growing toolkit. Replace these with the technologies you actually use.</p></div>
+      <div class="skills-grid">
+        <div class="skill"><span class="skill-icon html">5</span><div><b>HTML5</b><small>Structure</small></div></div>
+        <div class="skill"><span class="skill-icon css">3</span><div><b>CSS3</b><small>Styling</small></div></div>
+        <div class="skill"><span class="skill-icon js">JS</span><div><b>JavaScript</b><small>Interactivity</small></div></div>
+        <div class="skill"><span class="skill-icon git">⌘</span><div><b>Git & GitHub</b><small>Version control</small></div></div>
+        <div class="skill"><span class="skill-icon ui">✦</span><div><b>Responsive Design</b><small>Mobile-first layouts</small></div></div>
+        <div class="skill"><span class="skill-icon learn">↗</span><div><b>Problem Solving</b><small>Always learning</small></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span class="gradient-text">built</span></h2><p class="section-subtitle">Add your real projects here and replace the sample links.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><b>WEB<br>PROJECT</b><i>↗</i></div><div class="project-content"><div class="project-meta"><span>WEBSITE</span><span>2026</span></div><h3>Personal Website</h3><p>A responsive website introducing me, my skills and my work.</p><div class="project-bottom"><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer" aria-label="View project">↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><b>YOUR<br>PROJECT</b><i>✦</i></div><div class="project-content"><div class="project-meta"><span>YOUR CATEGORY</span><span>2026</span></div><h3>Project Two</h3><p>Write a short, clear description of another project you have made.</p><div class="project-bottom"><div class="tags"><span>Technology</span><span>Tools</span></div><a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer" aria-label="View project">↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><b>NEW<br>IDEA</b><i>⌘</i></div><div class="project-content"><div class="project-meta"><span>EXPERIMENT</span><span>2026</span></div><h3>More coming soon</h3><p>I'm always learning and working on something new. Stay tuned!</p><div class="project-bottom"><div class="tags"><span>Learning</span><span>Building</span></div><a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer" aria-label="View GitHub">↗</a></div></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><p class="eyebrow">04 / SAY HELLO</p><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>I'm always happy to connect, learn and talk about interesting projects.</p><a class="button button-primary" href="mailto:YOUR_EMAIL">Send me an email <span>↗</span></a><div class="contact-social"><a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">GitHub</a><a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer">LinkedIn</a></div></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">Y</span><span>YOUR NAME<span class="accent">.</span></span></a><p>Designed & built with curiosity. © <span id="year"></span></p><a href="#home" class="back-top">Back to top ↑</a></footer>
+</body>
+</html>
